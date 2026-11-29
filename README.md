@@ -6,6 +6,8 @@
 
 <p align="center">
   <a href="https://glama.ai/mcp/servers/fireaideveloper/GitHub-AI-MCP"><img src="https://glama.ai/mcp/servers/fireaideveloper/GitHub-AI-MCP/badges/score.svg" alt="GitHub AI MCP MCP server – quality and maintenance score on Glama"></a>
+  <a href="https://pypi.org/project/github-ai-mcp/"><img src="https://img.shields.io/pypi/v/github-ai-mcp?label=PyPI" alt="PyPI version"></a>
+  <a href="https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.fireaideveloper%2Fgithub-ai-mcp"><img src="https://img.shields.io/badge/MCP-Official%20Registry-5B5BD6" alt="Official MCP Registry"></a>
 </p>
 
 <p align="center"><strong>AI-assisted GitHub development, with local review and policy-controlled publication.</strong></p>
@@ -22,11 +24,42 @@
 
 GitHub-AI-MCP is a desktop application and Model Context Protocol (MCP) server for controlled GitHub development. It combines local review, protected credentials, diagnostics and background service supervision with a policy-enforced Git workflow. It does not include an LLM or require an OpenAI API key for local Git/MCP work.
 
-**Distribution:** one `GitHub-AI-MCP.exe` for Windows. The source project is Python 3.12+; end users of the built EXE need no separate Python or Git installation.
+**Distribution:** Python package on PyPI for CLI/MCP and a separate `GitHub-AI-MCP.exe` for Windows. End users of the built EXE need no separate Python or Git installation.
 
 [Getting started](#getting-started) · [Features](#features) · [Architecture](#architecture) · [Workflow](#workflow) · [Security](#security) · [Build on Windows](#build-on-windows) · [Usage](#usage) · [Documentation](#documentation)
 
 ## Getting started
+
+### Install from PyPI (CLI / MCP)
+
+Requires Python 3.12+, Git and an OS credential vault. Private Git operations also require GitHub CLI (`gh`). The Python package does not bundle the Windows EXE, Git or tunnel-client.
+
+With [uv](https://docs.astral.sh/uv/) installed:
+
+```bash
+uvx github-ai-mcp==1.0.2 init
+uvx github-ai-mcp==1.0.2 serve
+```
+
+Alternatively, in an activated Python virtual environment:
+
+```bash
+python -m pip install github-ai-mcp==1.0.2
+github-ai-mcp init
+github-ai-mcp serve
+```
+
+Run `init` only for first-time setup; do not overwrite existing configuration. Before serving, configure the repository allowlist and, if needed, authenticate locally with `github-ai-mcp login` (or `uvx github-ai-mcp==1.0.2 login`). Default mode is READ_ONLY with no repositories or write grants.
+
+Example local MCP client configuration (with uvx on PATH):
+
+```json
+{"mcpServers":{"github-ai-mcp":{"command":"uvx","args":["github-ai-mcp==1.0.2","serve"]}}}
+```
+
+Do not put credentials in the client JSON or expose loopback HTTP or private tunnels publicly. [Connection guide](docs/MCP_CONNECTION.md) · [Security model](docs/SECURITY_MODEL.md) · [Releases](https://github.com/fireaideveloper/GitHub-AI-MCP/releases).
+
+### Windows EXE
 
 [![Start here — prepare, build, configure and connect](assets/readme/quickstart-en.svg)](docs/QUICKSTART_EN.md)
 
