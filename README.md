@@ -8,6 +8,9 @@
   <a href="https://glama.ai/mcp/servers/fireaideveloper/GitHub-AI-MCP"><img src="https://glama.ai/mcp/servers/fireaideveloper/GitHub-AI-MCP/badges/score.svg" alt="GitHub AI MCP MCP server – quality and maintenance score on Glama"></a>
   <a href="https://pypi.org/project/github-ai-mcp/"><img src="https://img.shields.io/pypi/v/github-ai-mcp?label=PyPI" alt="PyPI version"></a>
   <a href="https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.fireaideveloper%2Fgithub-ai-mcp"><img src="https://img.shields.io/badge/MCP-Official%20Registry-5B5BD6" alt="Official MCP Registry"></a>
+</p>
+
+<p align="center">
   <a href="https://launchmcp.co/mcp/servers/fireaideveloper/github-ai-mcp?utm_source=badge&amp;utm_medium=referral" target="_blank" rel="nofollow noopener noreferrer"><img src="https://launchmcp.co/featured-badge.png?v=1" alt="Featured on Launch MCP" width="200" height="52"></a>
 </p>
 
