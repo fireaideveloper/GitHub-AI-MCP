@@ -8,6 +8,10 @@
   <a href="https://glama.ai/mcp/servers/fireaideveloper/GitHub-AI-MCP"><img src="https://glama.ai/mcp/servers/fireaideveloper/GitHub-AI-MCP/badges/score.svg" alt="GitHub AI MCP — оценка качества и поддержки на Glama"></a>
   <a href="https://pypi.org/project/github-ai-mcp/"><img src="https://img.shields.io/pypi/v/github-ai-mcp?label=PyPI" alt="PyPI version"></a>
   <a href="https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.fireaideveloper%2Fgithub-ai-mcp"><img src="https://img.shields.io/badge/MCP-Official%20Registry-5B5BD6" alt="Official MCP Registry"></a>
+  <a href="https://mcpservers.org/servers/fireaideveloper/github-ai-mcp"><img src="https://mcpservers.org/badge.svg" alt="Listed on MCPServers.org" /></a>
+  <a href="https://mcprush.com/fireaideveloper/github-ai-mcp"><img src="https://img.shields.io/badge/MCPRush-Listed-34D399" alt="Listed on MCPRush" /></a>
+  <a href="https://github.com/mcpHQ/awesome-mcp-servers/pull/1122"><img src="https://img.shields.io/badge/mcpHQ-Merged-8957E5?logo=github" alt="mcpHQ catalog contribution merged" /></a>
+  <a href="https://github.com/Sagargupta16/awesome-mcp-servers/pull/610"><img src="https://img.shields.io/badge/Awesome_MCP-Merged-8957E5?logo=github" alt="Sagargupta16 catalog contribution merged" /></a>
   <a href="https://launchmcp.co/mcp/servers/fireaideveloper/github-ai-mcp?utm_source=badge&amp;utm_medium=referral" target="_blank" rel="nofollow noopener noreferrer"><img src="https://launchmcp.co/featured-badge.png?v=1" alt="Featured on Launch MCP" width="200" height="52"></a>
 </p>
 
